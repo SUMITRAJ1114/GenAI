@@ -34,6 +34,8 @@
 - **Google Cloud Platform** account (or use local mocks)
 - **Git** for version control
 
+For detailed setup instructions, see our [Unified Setup Guide](docs/UNIFIED_SETUP_GUIDE.md).
+
 ### 1. Clone and Setup
 
 ```bash
@@ -118,6 +120,21 @@ flowchart TB
 - **Data**: Firestore, BigQuery, Cloud Storage
 - **Infrastructure**: Cloud Run, Firebase Hosting, Pub/Sub
 
+## 📚 Documentation
+
+### Setup & Configuration
+- [**Unified Setup Guide**](docs/UNIFIED_SETUP_GUIDE.md) - Complete setup instructions for development and deployment
+- [**Firebase Configuration**](frontend/FIREBASE_SETUP_GUIDE.md) - Setup Firebase for authentication and database
+- [**Google OAuth Setup**](frontend/docs/GOOGLE_OAUTH_SETUP.md) - Configure Google OAuth for authentication
+- [**GitHub OAuth Setup**](docs/GITHUB_OAUTH_SETUP.md) - Configure GitHub OAuth for authentication
+
+### Technical Documentation
+- [**Backend Documentation**](backend/BACKEND_DOCUMENTATION.md) - Comprehensive backend API and features
+- [**Backend Features Summary**](backend/BACKEND_FEATURES_SUMMARY.md) - Overview of backend capabilities
+- [**API Reference**](http://localhost:8000/api/docs) - Interactive API documentation (local development)
+- [**Roadmap**](roadmap.md) - Feature roadmap and implementation plan
+- [**Contributing Guide**](CONTRIBUTING.md) - How to contribute to the project
+
 ## 📖 API Reference
 
 ### Core Endpoints
@@ -168,7 +185,7 @@ Retrieve previous analysis result.
 #### GET /v1/admin/queue
 Get content requiring moderation (admin only).
 
-[**Full API Documentation →**](http://localhost:8000/api/docs)
+For full API documentation, visit [API Documentation](http://localhost:8000/api/docs) in your development environment.
 
 ## 🧪 Development
 
@@ -259,6 +276,8 @@ The project uses automated code quality tools:
 
 ## 🚀 Deployment
 
+For detailed deployment instructions, see our [Unified Setup Guide](docs/UNIFIED_SETUP_GUIDE.md).
+
 ### Development Environment
 
 ```bash
@@ -323,13 +342,6 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 - Update documentation as needed
 - Ensure all CI checks pass
 
-## 📄 Documentation
-
-- **[Roadmap](roadmap.md)**: Detailed feature roadmap and implementation plan
-- **[API Docs](http://localhost:8000/api/docs)**: Interactive API documentation
-- **[Architecture](docs/architecture.md)**: System design and component overview
-- **[Deployment Guide](docs/deployment.md)**: Production deployment instructions
-
 ## 🆘 Support
 
 ### Getting Help
@@ -388,9 +400,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Google Cloud Platform**: Infrastructure and AI services
 - **Firebase**: Authentication and hosting
-- **OpenAI**: Initial research and development inspiration
-- **Fact-checking organizations**: AltNews, Boom, WebQoof, Snopes, PolitiFact
 - **Open source community**: Various libraries and tools
+- **Fact-checking organizations**: AltNews, Boom, WebQoof, Snopes, PolitiFact
 
 ---
 
